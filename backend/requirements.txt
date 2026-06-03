@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+requests
+tabulate
+google-genai
+python-dotenv

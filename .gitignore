@@ -1,0 +1,13 @@
+# Environments
+.env
+.env.local
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
